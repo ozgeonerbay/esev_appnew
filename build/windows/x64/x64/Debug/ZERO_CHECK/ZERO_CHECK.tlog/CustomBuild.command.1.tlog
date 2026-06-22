@@ -1,6 +1,6 @@
-^C:\USERS\90539\ONEDRIVE\BELGELER\MASAÜSTÜ\ESEVAPP\ESEV_APP\BUILD\WINDOWS\X64\CMAKEFILES\67ED6B920739311F8CFEB519C01CE646\GENERATE.STAMP.RULE
+^C:\PROJECTS\ESEV_APP\BUILD\WINDOWS\X64\CMAKEFILES\CEDD98F3EF89A182C5AFA438F51775CF\GENERATE.STAMP.RULE
 setlocal
-"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/90539/OneDrive/Belgeler/Masaüstü/Esevapp/esev_app/windows -BC:/Users/90539/OneDrive/Belgeler/Masaüstü/Esevapp/esev_app/build/windows/x64 --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/90539/OneDrive/Belgeler/Masaüstü/Esevapp/esev_app/build/windows/x64/esev_app.slnx
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/projects/esev_app/windows -BC:/projects/esev_app/build/windows/x64 --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/projects/esev_app/build/windows/x64/esev_app.slnx
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone

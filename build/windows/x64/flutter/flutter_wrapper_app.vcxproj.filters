@@ -1,28 +1,28 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <ClCompile Include="C:\Users\90539\OneDrive\Belgeler\Masaüstü\Esevapp\esev_app\windows\flutter\ephemeral\cpp_client_wrapper\core_implementations.cc">
+    <ClCompile Include="C:\projects\esev_app\windows\flutter\ephemeral\cpp_client_wrapper\core_implementations.cc">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\90539\OneDrive\Belgeler\Masaüstü\Esevapp\esev_app\windows\flutter\ephemeral\cpp_client_wrapper\standard_codec.cc">
+    <ClCompile Include="C:\projects\esev_app\windows\flutter\ephemeral\cpp_client_wrapper\standard_codec.cc">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\90539\OneDrive\Belgeler\Masaüstü\Esevapp\esev_app\windows\flutter\ephemeral\cpp_client_wrapper\flutter_engine.cc">
+    <ClCompile Include="C:\projects\esev_app\windows\flutter\ephemeral\cpp_client_wrapper\flutter_engine.cc">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\90539\OneDrive\Belgeler\Masaüstü\Esevapp\esev_app\windows\flutter\ephemeral\cpp_client_wrapper\flutter_view_controller.cc">
+    <ClCompile Include="C:\projects\esev_app\windows\flutter\ephemeral\cpp_client_wrapper\flutter_view_controller.cc">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Users\90539\OneDrive\Belgeler\Masaüstü\Esevapp\esev_app\windows\flutter\CMakeLists.txt" />
+    <CustomBuild Include="C:\projects\esev_app\windows\flutter\CMakeLists.txt" />
   </ItemGroup>
   <ItemGroup>
     <Filter Include="CMake Rules">
-      <UniqueIdentifier>{F0971020-E6DF-3714-A484-7A5DCBABB987}</UniqueIdentifier>
+      <UniqueIdentifier>{86764302-88B7-309C-A445-D1CF128111B9}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source Files">
-      <UniqueIdentifier>{7E70AE3F-79EE-32FB-AC1B-826F06F4520A}</UniqueIdentifier>
+      <UniqueIdentifier>{54CB6564-03C4-3673-90A0-6C1E18B340A8}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
 </Project>

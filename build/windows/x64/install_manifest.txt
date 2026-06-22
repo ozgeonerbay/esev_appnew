@@ -1,0 +1,15 @@
+C:/projects/esev_app/build/windows/x64/runner/Debug/data/icudtl.dat
+C:/projects/esev_app/build/windows/x64/runner/Debug/flutter_windows.dll
+C:/projects/esev_app/build/windows/x64/runner/Debug/data/flutter_assets/AssetManifest.bin
+C:/projects/esev_app/build/windows/x64/runner/Debug/data/flutter_assets/AssetManifest.bin.json
+C:/projects/esev_app/build/windows/x64/runner/Debug/data/flutter_assets/assets/data/courses.json
+C:/projects/esev_app/build/windows/x64/runner/Debug/data/flutter_assets/assets/data/events.json
+C:/projects/esev_app/build/windows/x64/runner/Debug/data/flutter_assets/FontManifest.json
+C:/projects/esev_app/build/windows/x64/runner/Debug/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+C:/projects/esev_app/build/windows/x64/runner/Debug/data/flutter_assets/kernel_blob.bin
+C:/projects/esev_app/build/windows/x64/runner/Debug/data/flutter_assets/NativeAssetsManifest.json
+C:/projects/esev_app/build/windows/x64/runner/Debug/data/flutter_assets/NOTICES
+C:/projects/esev_app/build/windows/x64/runner/Debug/data/flutter_assets/NOTICES.Z
+C:/projects/esev_app/build/windows/x64/runner/Debug/data/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf
+C:/projects/esev_app/build/windows/x64/runner/Debug/data/flutter_assets/shaders/ink_sparkle.frag
+C:/projects/esev_app/build/windows/x64/runner/Debug/data/flutter_assets/shaders/stretch_effect.frag

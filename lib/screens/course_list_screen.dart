@@ -15,27 +15,29 @@ class CourseListScreen extends StatefulWidget {
 class _CourseListScreenState extends State<CourseListScreen> {
   final _courseRepository = CourseRepository();
 
-  static const _categories = [
-    'Hepsi',
-    'Akademi ve Okullar',
-    'Atölyeler',
-    'El Sanatları',
-    'Engelsiz Sanat',
-    'Geleneksel Sanatlar',
-    'Kişisel Gelişim ve Akademik Eğitimler',
-    'Korolar',
-    'Müzik',
-    'Sahne Sanatları',
-    'SanaTatil Yaz Okulu',
-  ];
-
   String _selectedCategory = 'Hepsi';
   late Future<List<Course>> _coursesFuture;
 
   @override
   void initState() {
     super.initState();
-    _coursesFuture = _courseRepository.getCourses();
+    _coursesFuture = _loadCourses();
+  }
+
+  Future<List<Course>> _loadCourses() => _courseRepository.getCourses();
+
+  void _reloadCourses() {
+    _courseRepository.clearCache();
+    setState(() {
+      _selectedCategory = 'Hepsi';
+      _coursesFuture = _loadCourses();
+    });
+  }
+
+  List<String> _buildCategories(List<Course> courses) {
+    final categories = courses.map((course) => course.category).toSet().toList()
+      ..sort();
+    return ['Hepsi', ...categories];
   }
 
   List<Course> _filterCourses(List<Course> courses) {
@@ -55,34 +57,6 @@ class _CourseListScreenState extends State<CourseListScreen> {
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          SizedBox(
-            height: 48,
-            child: ListView.separated(
-              scrollDirection: Axis.horizontal,
-              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-              itemCount: _categories.length,
-              separatorBuilder: (_, __) => const SizedBox(width: 8),
-              itemBuilder: (context, index) {
-                final category = _categories[index];
-                final isSelected = category == _selectedCategory;
-                return FilterChip(
-                  label: Text(category),
-                  selected: isSelected,
-                  onSelected: (_) {
-                    setState(() => _selectedCategory = category);
-                  },
-                  showCheckmark: false,
-                  labelStyle: TextStyle(
-                    color: isSelected
-                        ? AppColors.primaryOrange
-                        : AppColors.textDark,
-                    fontWeight:
-                        isSelected ? FontWeight.w600 : FontWeight.w500,
-                  ),
-                );
-              },
-            ),
-          ),
           Expanded(
             child: FutureBuilder<List<Course>>(
               future: _coursesFuture,
@@ -92,30 +66,90 @@ class _CourseListScreenState extends State<CourseListScreen> {
                 }
                 if (snapshot.hasError) {
                   return Center(
-                    child: Text('Kurslar yüklenemedi: ${snapshot.error}'),
+                    child: Padding(
+                      padding: const EdgeInsets.all(24),
+                      child: Column(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          Text(
+                            'Kurslar yüklenemedi: ${snapshot.error}',
+                            textAlign: TextAlign.center,
+                          ),
+                          const SizedBox(height: 16),
+                          ElevatedButton(
+                            onPressed: _reloadCourses,
+                            child: const Text('Tekrar Dene'),
+                          ),
+                        ],
+                      ),
+                    ),
                   );
                 }
 
-                final filtered = _filterCourses(snapshot.data ?? []);
+                final courses = snapshot.data ?? [];
+                final categories = _buildCategories(courses);
+                final filtered = _filterCourses(courses);
 
-                if (filtered.isEmpty) {
-                  return const Center(
-                    child: Text('Bu kategoride kurs bulunamadı.'),
-                  );
+                if (courses.isEmpty) {
+                  return const Center(child: Text('Kurs bulunamadı.'));
                 }
 
-                return GridView.builder(
-                  padding: const EdgeInsets.all(16),
-                  gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-                    crossAxisCount: 2,
-                    childAspectRatio: 0.72,
-                    crossAxisSpacing: 12,
-                    mainAxisSpacing: 12,
-                  ),
-                  itemCount: filtered.length,
-                  itemBuilder: (context, index) {
-                    return CourseCard(course: filtered[index]);
-                  },
+                return Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    SizedBox(
+                      height: 48,
+                      child: ListView.separated(
+                        scrollDirection: Axis.horizontal,
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 16,
+                          vertical: 8,
+                        ),
+                        itemCount: categories.length,
+                        separatorBuilder: (_, __) => const SizedBox(width: 8),
+                        itemBuilder: (context, index) {
+                          final category = categories[index];
+                          final isSelected = category == _selectedCategory;
+                          return FilterChip(
+                            label: Text(category),
+                            selected: isSelected,
+                            onSelected: (_) {
+                              setState(() => _selectedCategory = category);
+                            },
+                            showCheckmark: false,
+                            labelStyle: TextStyle(
+                              color: isSelected
+                                  ? AppColors.primaryOrange
+                                  : AppColors.textDark,
+                              fontWeight: isSelected
+                                  ? FontWeight.w600
+                                  : FontWeight.w500,
+                            ),
+                          );
+                        },
+                      ),
+                    ),
+                    Expanded(
+                      child: filtered.isEmpty
+                          ? const Center(
+                              child: Text('Bu kategoride kurs bulunamadı.'),
+                            )
+                          : GridView.builder(
+                              padding: const EdgeInsets.all(16),
+                              gridDelegate:
+                                  const SliverGridDelegateWithFixedCrossAxisCount(
+                                crossAxisCount: 2,
+                                childAspectRatio: 0.72,
+                                crossAxisSpacing: 12,
+                                mainAxisSpacing: 12,
+                              ),
+                              itemCount: filtered.length,
+                              itemBuilder: (context, index) {
+                                return CourseCard(course: filtered[index]);
+                              },
+                            ),
+                    ),
+                  ],
                 );
               },
             ),

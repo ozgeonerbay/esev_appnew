@@ -1,22 +1,18 @@
-import 'dart:convert';
-
-import 'package:flutter/services.dart';
-
+import '../data/course_data_source.dart';
 import '../models/course.dart';
 
 class CourseRepository {
-  static const _assetPath = 'assets/data/courses.json';
+  final CourseDataSource _dataSource;
 
   List<Course>? _cache;
+
+  CourseRepository({CourseDataSource? dataSource})
+      : _dataSource = dataSource ?? CourseDataSource();
 
   Future<List<Course>> getCourses() async {
     if (_cache != null) return _cache!;
 
-    final jsonString = await rootBundle.loadString(_assetPath);
-    final List<dynamic> jsonList = json.decode(jsonString) as List<dynamic>;
-    _cache = jsonList
-        .map((item) => Course.fromJson(item as Map<String, dynamic>))
-        .toList();
+    _cache = await _dataSource.loadCourses();
     return _cache!;
   }
 
@@ -28,4 +24,6 @@ class CourseRepository {
       return null;
     }
   }
+
+  void clearCache() => _cache = null;
 }

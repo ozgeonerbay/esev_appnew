@@ -1,29 +1,20 @@
-import 'dart:convert';
-
-import 'package:flutter/services.dart';
-
+import '../data/course_data_source.dart';
 import '../models/course.dart';
 
-/// Course data service with local mock JSON.
-/// Replace asset loading with API client when backend is ready.
+/// Course data service backed by the live ESEV website scraper.
 class CourseService {
-  static const _assetPath = 'assets/data/courses.json';
+  final CourseDataSource _dataSource;
 
   List<Course>? _cache;
+
+  CourseService({CourseDataSource? dataSource})
+      : _dataSource = dataSource ?? CourseDataSource();
 
   Future<List<Course>> getCourses() async {
     if (_cache != null) return _cache!;
 
-    try {
-      final jsonString = await rootBundle.loadString(_assetPath);
-      final List<dynamic> jsonList = json.decode(jsonString) as List<dynamic>;
-      _cache = jsonList
-          .map((item) => Course.fromJson(item as Map<String, dynamic>))
-          .toList();
-      return _cache!;
-    } catch (e) {
-      throw CourseServiceException('Kurslar yüklenemedi: $e');
-    }
+    _cache = await _dataSource.loadCourses();
+    return _cache!;
   }
 
   Future<Course?> getCourseById(String id) async {
