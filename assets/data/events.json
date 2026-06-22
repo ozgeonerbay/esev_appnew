@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "title": "ESEV Bahar Konseri",
+    "date": "2026-06-28T19:30:00.000",
+    "location": "Dr. Kadir Topbaş Kültür Sanat Merkezi",
+    "image": "https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?q=80&w=800",
+    "description": "ESEV müzik kursiyerlerinin hazırladığı bahar konseri. Klasik ve halk müziğinden seçkin eserler sahnelenecektir.",
+    "isUpcoming": true
+  },
+  {
+    "id": "2",
+    "title": "Geleneksel Sanatlar Sergisi",
+    "date": "2026-07-05T14:00:00.000",
+    "location": "Dr. Kadir Topbaş Kültür Sanat Merkezi",
+    "image": "https://images.unsplash.com/photo-1460661419345-085b112af50f?q=80&w=800",
+    "description": "Ebru, hat ve tezhip kursiyerlerinin eserlerinden oluşan geleneksel sanatlar sergisi ziyarete açılıyor.",
+    "isUpcoming": true
+  },
+  {
+    "id": "3",
+    "title": "SanaTatil Yaz Okulu Açılış",
+    "date": "2026-07-15T10:00:00.000",
+    "location": "ESEV Merkez Binası",
+    "image": "https://images.unsplash.com/photo-1523580495183-7f8a9923574b?q=80&w=800",
+    "description": "2026 SanaTatil Yaz Okulu programının açılış töreni ve tanıtım etkinliği. Tüm branşlar tanıtılacaktır.",
+    "isUpcoming": true
+  },
+  {
+    "id": "4",
+    "title": "Tiyatro Gösterisi: Bir Şehir Masalı",
+    "date": "2026-08-02T20:00:00.000",
+    "location": "ESEV Cep Sahnesi",
+    "image": "https://images.unsplash.com/photo-1503099824679-8e6844f6a438?q=80&w=800",
+    "description": "Sahne sanatları kursiyerlerinin hazırladığı 'Bir Şehir Masalı' adlı oyunun prömiyer gösterimi.",
+    "isUpcoming": true
+  },
+  {
+    "id": "5",
+    "title": "ESEV Yıl Sonu Gösterisi",
+    "date": "2026-01-18T19:00:00.000",
+    "location": "Dr. Kadir Topbaş Kültür Sanat Merkezi",
+    "image": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=800",
+    "description": "2025-2026 eğitim döneminin kapanış gösterisi. Tüm branşlardan performanslar sunuldu.",
+    "isUpcoming": false
+  },
+  {
+    "id": "6",
+    "title": "Engelsiz Sanat Festivali",
+    "date": "2026-03-22T13:00:00.000",
+    "location": "ESEV Merkez Binası",
+    "image": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=800",
+    "description": "Engelsiz sanat programı kursiyerlerinin eser ve performanslarını sergilediği kapsayıcı sanat festivali.",
+    "isUpcoming": false
+  },
+  {
+    "id": "7",
+    "title": "Koro Bahar Provası – Açık Prova",
+    "date": "2026-04-10T18:30:00.000",
+    "location": "Dr. Kadir Topbaş Kültür Sanat Merkezi",
+    "image": "https://images.unsplash.com/photo-1516280440614-379684bb231f?q=80&w=800",
+    "description": "ESEV Kadın Korosu'nun bahar konseri öncesi halka açık prova etkinliği gerçekleştirildi.",
+    "isUpcoming": false
+  },
+  {
+    "id": "8",
+    "title": "El Sanatları Atölye Günü",
+    "date": "2026-05-08T11:00:00.000",
+    "location": "ESEV Merkez Binası",
+    "image": "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?q=80&w=800",
+    "description": "Seramik, origami ve kağıt sanatları atölyelerinin bir arada tanıtıldığı interaktif atölye günü.",
+    "isUpcoming": false
+  }
+]

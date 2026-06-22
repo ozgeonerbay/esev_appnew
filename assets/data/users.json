@@ -1,0 +1,20 @@
+[
+  {
+    "id": "user-1",
+    "fullName": "Özge Önerbay",
+    "email": "ozge@example.com",
+    "phone": "05551234567",
+    "password": "123456",
+    "studentId": "ESEV-2026-0042",
+    "registeredCourseIds": ["1", "5", "8"]
+  },
+  {
+    "id": "user-2",
+    "fullName": "Ahmet Yılmaz",
+    "email": "ahmet@example.com",
+    "phone": "05559876543",
+    "password": "123456",
+    "studentId": "ESEV-2026-0087",
+    "registeredCourseIds": ["2", "3"]
+  }
+]

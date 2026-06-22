@@ -1,0 +1,119 @@
+[
+  {
+    "id": "1",
+    "title": "Keman Atölyesi",
+    "category": "Müzik",
+    "image": "https://images.unsplash.com/photo-1612225330812-01a9c6b355ee?q=80&w=800",
+    "instructor": { "name": "Feyza Kartopu" },
+    "capacity": { "enrolled": 12, "total": 15 },
+    "description": "Keman çalmaya sıfırdan başlayan veya temel bilgilerini geliştirmek isteyen kursiyerler için tasarlanmış kapsamlı bir atölyedir. Nota okuma, yay tekniği, solfej ve repertuar çalışmaları ile bireysel ve grup performanslarına hazırlık yapılır. Dr. Kadir Topbaş Kültür Sanat Merkezi'nde haftada iki gün uygulanmaktadır."
+  },
+  {
+    "id": "2",
+    "title": "Piyano Temel Eğitimi",
+    "category": "Müzik",
+    "image": "https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?q=80&w=800",
+    "instructor": { "name": "Ayşe Demirci" },
+    "capacity": { "enrolled": 18, "total": 20 },
+    "description": "Piyano tuşlarına ilk adımını atanlar için nota bilgisi, parmak egzersizleri, klasik ve halk müziği repertuarı içeren temel eğitim programıdır. Her seviyeye uygun bireysel çalışma planları ile kursiyerlerin müzikal ifade becerileri geliştirilir."
+  },
+  {
+    "id": "3",
+    "title": "Ebru Sanatı",
+    "category": "Geleneksel Sanatlar",
+    "image": "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?q=80&w=800",
+    "instructor": { "name": "Mehmet Usta" },
+    "capacity": { "enrolled": 10, "total": 12 },
+    "description": "UNESCO Somut Olmayan Kültürel Miras listesinde yer alan ebru sanatının tarihçesi, malzeme bilgisi ve uygulama teknikleri bu kursta aktarılır. Kursiyerler kendi ebru eserlerini oluşturarak geleneksel Türk sanatının inceliklerini keşfeder."
+  },
+  {
+    "id": "4",
+    "title": "Hat Sanatı",
+    "category": "Geleneksel Sanatlar",
+    "image": "https://images.unsplash.com/photo-1586075010923-2dd457fbef41?q=80&w=800",
+    "instructor": { "name": "Hüseyin Yılmaz" },
+    "capacity": { "enrolled": 8, "total": 10 },
+    "description": "Arap harfleri ile yazı sanatının temel prensipleri, kalemi tutuş, mürekkep hazırlama ve kompozisyon teknikleri öğretilir. Geleneksel hat sanatının estetik ve manevi boyutları bir arada ele alınarak kursiyerlere otantik bir deneyim sunulur."
+  },
+  {
+    "id": "5",
+    "title": "Temel Oyunculuk",
+    "category": "Sahne Sanatları",
+    "image": "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?q=80&w=800",
+    "instructor": { "name": "Erhan İdiz" },
+    "capacity": { "enrolled": 8, "total": 20 },
+    "description": "Sahne varlığı, ses kullanımı, doğaçlama ve karakter analizi üzerine yoğunlaşan bu program, tiyatro sanatına ilgi duyan her yaştan kursiyere açıktır. Dönem sonunda kısa bir sahne gösterisi ile kursiyerler performans deneyimi kazanır."
+  },
+  {
+    "id": "6",
+    "title": "Seramik Atölyesi",
+    "category": "El Sanatları",
+    "image": "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?q=80&w=800",
+    "instructor": { "name": "Zeynep Arslan" },
+    "capacity": { "enrolled": 14, "total": 16 },
+    "description": "Çömlekçi çarkı ve el şekillendirme teknikleri ile seramik hamurundan özgün eserler üretmeyi öğreten uygulamalı bir atölyedir. Sırlama, fırınlama ve dekorasyon süreçleri adım adım uygulanır."
+  },
+  {
+    "id": "7",
+    "title": "Origami ve Kağıt Sanatları",
+    "category": "El Sanatları",
+    "image": "https://images.unsplash.com/photo-1586075010923-2dd457fbef41?q=80&w=800",
+    "instructor": { "name": "Elif Koç" },
+    "capacity": { "enrolled": 6, "total": 12 },
+    "description": "Japon kağıt katlama sanatından ilham alan bu kursta farklı zorluk seviyelerinde origami modelleri, kağıt quilling ve pop-up teknikleri öğretilir. Yaratıcılığı destekleyen eğlenceli ve öğretici bir program sunulmaktadır."
+  },
+  {
+    "id": "8",
+    "title": "Diksiyon ve Hitabet",
+    "category": "Kişisel Gelişim ve Akademik Eğitimler",
+    "image": "https://images.unsplash.com/photo-1475721027880-d8e57767dad9?q=80&w=800",
+    "instructor": { "name": "Dr. Selin Aktaş" },
+    "capacity": { "enrolled": 22, "total": 25 },
+    "description": "Etkili iletişim, doğru nefes alma, ses tonu ve beden dili konularında kapsamlı eğitim veren bu program, topluluk önünde konuşma kaygısını azaltmayı hedefler. Sunum teknikleri ve retorik beceriler geliştirilir."
+  },
+  {
+    "id": "9",
+    "title": "Çocuk Resim Atölyesi",
+    "category": "Atölyeler",
+    "image": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?q=80&w=800",
+    "instructor": { "name": "Ercan Yılmaz" },
+    "capacity": { "enrolled": 15, "total": 15 },
+    "description": "7-14 yaş arası çocuklara yönelik renk teorisi, kompozisyon ve farklı boyama tekniklerini keşfettiren yaratıcı bir atölyedir. Her çocuğun bireysel ifade tarzını destekleyen oyun temelli öğrenme yöntemleri kullanılır."
+  },
+  {
+    "id": "10",
+    "title": "ESEV Kadın Korosu",
+    "category": "Korolar",
+    "image": "https://images.unsplash.com/photo-1516280440614-379684bb231f?q=80&w=800",
+    "instructor": { "name": "Prof. Dr. Aylin Özkan" },
+    "capacity": { "enrolled": 35, "total": 40 },
+    "description": "Klasik Türk müziğinden çağdaş eserlere geniş bir repertuarla çalışan ESEV Kadın Korosu, haftalık provalarla konserlere hazırlanır. Koro deneyimi olan ve olmayan tüm kadın kursiyerlerimize kapımız açıktır."
+  },
+  {
+    "id": "11",
+    "title": "SanaTatil Yaz Okulu – Drama",
+    "category": "SanaTatil Yaz Okulu",
+    "image": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=800",
+    "instructor": { "name": "Canan Ertekin" },
+    "capacity": { "enrolled": 20, "total": 25 },
+    "description": "Yaz dönemine özel SanaTatil programının drama branşında çocuklar ve gençler yaratıcı drama, maske çalışmaları ve kısa oyun yazımı teknikleriyle tanışır. Eğlenceli ve öğretici bir yaz okulu deneyimi sunulmaktadır."
+  },
+  {
+    "id": "12",
+    "title": "Güzel Sanatlara Hazırlık",
+    "category": "Akademi ve Okullar",
+    "image": "https://images.unsplash.com/photo-1460661419345-085b112af50f?q=80&w=800",
+    "instructor": { "name": "Ercan Yılmaz" },
+    "capacity": { "enrolled": 12, "total": 15 },
+    "description": "Güzel sanatlar fakülteleri giriş sınavlarına hazırlanan adaylara yönelik desen, model, kompozisyon ve portfolyo hazırlama eğitimi verilir. Deneyimli eğitmenler eşliğinde yoğun ve sistematik bir hazırlık programı uygulanır."
+  },
+  {
+    "id": "13",
+    "title": "Engelsiz Resim Atölyesi",
+    "category": "Engelsiz Sanat",
+    "image": "https://images.unsplash.com/photo-1547891654-f9165cee7be1?q=80&w=800",
+    "instructor": { "name": "Deniz Kaya" },
+    "capacity": { "enrolled": 9, "total": 12 },
+    "description": "Engelli bireylerin sanat yoluyla kendilerini ifade etmelerini destekleyen kapsayıcı bir atölyedir. Erişilebilir malzemeler ve uyarlanmış tekniklerle her kursiyerin yaratıcı potansiyeli ortaya çıkarılır."
+  }
+]
